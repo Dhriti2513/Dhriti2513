@@ -331,6 +331,7 @@ A collection of Python-based applications exploring programming logic and practi
   <a href="https://github.com/Dhriti2513/codsoft-machine-learning-internship">
   <img src="https://img.shields.io/badge/VIEW%20PROJECT-203D50?style=flat-square&logo=github&logoColor=white"/>
 </a>
+</p>
 
 ---
 
@@ -390,7 +391,7 @@ A collection of Python-based applications exploring programming logic and practi
 <h2 align="center">GITHUB ACTIVITY</h2>
 
 <p align="center">
-  <i>A snapshot of my open-source journey and development activity.</i>
+  <i>A snapshot of my GitHub activity and development activity.</i>
 </p>
 
 <p align="center">
