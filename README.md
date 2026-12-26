@@ -140,17 +140,13 @@ Currently, my focus is on strengthening my programming skills, exploring softwar
 
 ---
 
-<!-- =============== PROJECT PORTFOLIO =============== -->
+<!-- =============== FEATURED PROJECTS =============== -->
 
-<h2 align="center">SELECTED PROJECTS</h2>
+<h2 align="center">FEATURED PROJECTS</h2>
 
 <p align="center">
-  <i>A collection of projects, experiments and things I've built along the way.</i>
+  <i>A few things I've explored and built.</i>
 </p>
-
----
-
-<h3>01 / SOFTWARE & PRODUCT DEVELOPMENT</h3>
 
 <table>
 <tr>
@@ -158,17 +154,10 @@ Currently, my focus is on strengthening my programming skills, exploring softwar
 
 <h3>NeuroLearn</h3>
 
-**Collaborative Development Project**
-
-My first project, developed as part of a team.
-
-**My Contributions**
-- Frontend development
-- UI implementation
-- Collaborative development
+Collaborative project focused on frontend development and UI implementation.
 
 <a href="https://github.com/Dhriti2513/NueroLearn">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-203D50?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-203D50?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -177,161 +166,41 @@ My first project, developed as part of a team.
 
 <h3>AI Internship Recommender</h3>
 
-**UI/UX Design Prototype**
-
-A conceptual internship recommendation platform designed to help students explore relevant opportunities.
-
-**My Contributions**
-- UI/UX design
-- Figma prototyping
-- User experience design
+An internship recommendation platform with frontend independently developed by me.
 
 <a href="https://github.com/Dhriti2513/AI-Based-Internship-Recommender">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-203D50?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-203D50?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </td>
 </tr>
-</table>
 
----
-
-<h3>02 / MACHINE LEARNING & DATA SCIENCE</h3>
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
 <h3>Credit Card Fraud Detection</h3>
 
-**Random Forest Classification**
+Random Forest classification model for identifying potentially fraudulent financial transactions.
 
-A classification system developed to identify potentially fraudulent financial transactions.
-
-**Technical Highlights**
-- Dataset with 550K+ transactions
-- Feature engineering
-- Class imbalance handling
-- Random Forest Classifier
-
-**Model Performance**
-- Fraud Recall: 97%
-- Fraud Precision: 96%
-- ROC-AUC: 0.9951
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>Bank Customer Churn Prediction</h3>
-
-**HistGradientBoosting Classification**
-
-A machine learning pipeline designed to predict customer churn.
-
-**Technical Highlights**
-- Data preprocessing
-- Categorical encoding
-- Feature preparation
-- HistGradientBoosting Classifier
-
-**Model Performance**
-- Accuracy: 86%
-- ROC-AUC: 0.8591
-- Churn Precision: 77%
-
-</td>
-</tr>
-</table>
-
-<p align="center">
 <a href="https://github.com/Dhriti2513/codsoft-machine-learning-internship">
-  <img src="https://img.shields.io/badge/EXPLORE%20CODSOFT%20PROJECTS-203D50?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-203D50?style=flat-square&logo=github&logoColor=white"/>
 </a>
-</p>
-
----
-
-<h3>03 / MACHINE LEARNING FUNDAMENTALS</h3>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<h3>House Price Prediction</h3>
-
-Regression-based project exploring property price estimation.
 
 </td>
 
-<td width="33%" valign="top">
-
-<h3>Salary Prediction</h3>
-
-Regression project exploring salary estimation through data.
-
-</td>
-
-<td width="33%" valign="top">
-
-<h3>Iris Classification</h3>
-
-Classification project using the Iris dataset.
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://github.com/Dhriti2513/Machine-Learning-Projects">
-  <img src="https://img.shields.io/badge/EXPLORE%20ML%20PROJECTS-203D50?style=flat-square&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
-<h3>04 / DEEP LEARNING & PYTHON APPLICATIONS</h3>
-
-<table>
-<tr>
 <td width="50%" valign="top">
 
 <h3>Character-Level Text Generation</h3>
 
-**Recurrent Neural Network**
+RNN-based deep learning experiment exploring character-level sequence generation.
 
-A deep learning experiment exploring character-level text generation.
-
-**Architecture & Training**
-- Character embeddings
-- Two-layer stacked RNN
-- 128 hidden units
-- 50-character context window
-- Adam optimizer
-- 1500 training epochs
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>Python Applications</h3>
-
-**Programming Projects**
-
-A collection of Python-based applications exploring programming logic and practical implementation.
-
-- Python Chatbot
-- ATM Simulator
+<a href="https://github.com/Dhriti2513/codsoft-machine-learning-internship">
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-203D50?style=flat-square&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/Dhriti2513/codsoft-machine-learning-internship">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-203D50?style=flat-square&logo=github&logoColor=white"/>
-</a>
-</p>
 
 ---
 
